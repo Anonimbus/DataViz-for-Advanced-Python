@@ -25,6 +25,13 @@ This repository contains code and resources used to create data visualizations f
 
 ---
 
+## Sources
+
+- Dataset : https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting
+- Presentation : https://docs.google.com/presentation/d/1HwQLUjrIZu6FStaYEl-PjGtqhcMyee7QyTJkMPQsk7o/
+
+---
+
 ## Features
 
 - Clean **line charts** for trends over time  
@@ -35,5 +42,3 @@ This repository contains code and resources used to create data visualizations f
 - **Pair plots** for multi-variable relationships  
 - **Interactive plots** using Plotly  
 - Dashboard mockup combining multiple visuals
-
----
